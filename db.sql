@@ -439,3 +439,15 @@ VALUES
   ('SUBMITTED', 'Enviada', 'El encuestado completó y envió la encuesta'),
   ('TERMINATED', 'Terminada por lógica', 'La respuesta terminó por regla de finalización'),
   ('DISQUALIFIED', 'Descalificada', 'La respuesta no califica por criterios de filtro/cuota');
+
+-- Tipos de pregunta
+INSERT INTO question_type (code, name, description)
+VALUES
+  ('SINGLE_CHOICE', 'Selección única', 'Pregunta con opciones de respuesta donde solo se permite elegir una'),
+  ('MULTI_CHOICE', 'Selección múltiple', 'Pregunta con opciones de respuesta donde se pueden elegir varias'),
+  ('TEXT_SHORT', 'Texto corto', 'Campo abierto para respuestas cortas como una palabra o frase breve'),
+  ('TEXT_LONG', 'Texto largo', 'Campo abierto para respuestas largas como comentarios o explicaciones'),
+  ('NUMERIC', 'Numérica', 'Pregunta que requiere un valor numérico como respuesta'),
+  ('DATE', 'Fecha', 'Pregunta que requiere seleccionar una fecha'),
+  ('BOOLEAN', 'Sí/No', 'Pregunta binaria que solo permite elegir entre dos valores'),
+  ('RATING', 'Escala de calificación', 'Pregunta que usa una escala simple, como 1 a 5 estrellas');
